@@ -1,5 +1,9 @@
 # For this assignment you must submit your first Project Snapshot. Submit URL to your Wiki page (see below).
 
+
+* [Gantt chart] (https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx)
+
+
 Use Git team assignment to track your progress.
 Create a read me file in your repository that describes the project.
 This document should include project title,  name and email for all team members
