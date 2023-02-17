@@ -26,10 +26,10 @@ The future of healthcare is here, and it's called Medical AI. This cutting-edge 
 
 
 # Project Snapshots
-## Project Snapshots 1
-## Project Snapshots 2
-## Project Snapshots 3
-## Project Snapshots 4
-## Project Snapshots 5
+Project Snapshots 1
+Project Snapshots 2
+Project Snapshots 3
+Project Snapshots 4
+Project Snapshots 5
 
 # Testing
