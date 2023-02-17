@@ -1,4 +1,5 @@
-# Senior Project Day for the School of Engineering and Computer Science (SOECS) will take place on May 7 @ 12:00-4:30 PM in CTC 114. Students, alumni, family, and friends are all invited to Senior Project Day. Unless prior arrangements are made with the instructor, you cannot receive a grade higher than a “D” for COMP 195 without attending and participating in the SOECS Senior Project Day.
+# Senior Project Day Oral Presentation
+Senior Project Day for the School of Engineering and Computer Science (SOECS) will take place on May 7 @ 12:00-4:30 PM in CTC 114. Students, alumni, family, and friends are all invited to Senior Project Day. Unless prior arrangements are made with the instructor, you cannot receive a grade higher than a “D” for COMP 195 without attending and participating in the SOECS Senior Project Day.
 
 Showing up late will reduce points. You will have a maximum of 5 minutes to deliver your presentation. About 5 slides. You should discuss the following in your presentation:
 
