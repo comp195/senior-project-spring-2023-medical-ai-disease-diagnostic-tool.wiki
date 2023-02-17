@@ -6,9 +6,9 @@
 
 # Developers 
 
-### Korie Westbrook: k_westbrook@u.pacific.edu
-### Mansoor Haidari: m_haidari@u.pacific.edu
-### Kelvin Luk: k_luk2@u.pacific.edu
+Korie Westbrook: k_westbrook@u.pacific.edu
+Mansoor Haidari: m_haidari@u.pacific.edu
+Kelvin Luk: k_luk2@u.pacific.edu
 
 
 # Welcome 
