@@ -1,6 +1,6 @@
 **WIKI**
 
-* [Home](https://github.com/mansoorhaidari/comp195-senior-project-spring-2023-medical-ai-disease-diagnostic-tool/wiki)
+* [Home]()
 
 # Welcome 
 # Medical AI - Disease diagnostic tool
