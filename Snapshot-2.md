@@ -1,17 +1,35 @@
-#For this assignment you must submit your second Project Snapshot. Submit URL to your Wiki page (see below).
+# project Snapshot 2
 
-Update read me file in your repository that describes the project.
-Project components
-Special notes as needed (this may be added to throughout the semester)
-Updated project plan
-Use the Git Wiki to create a page for each snapshot.
-Identify completed activities. 
-List activities behind schedule
-Specify tasks to be completed for next snapshot
- List challenges, concerns, blockers impeding the project from moving forward.
-Weekly Stand Up Meetings with Professor
-Project artifacts - This should be checked into Git files
-Source code
-Requirements Documents
-Design Documents
-Test plans and results
+# Completed Activities
+
+
+* Created Gantt Chart 
+* Excel Spreadsheet file download: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx)
+
+* Web Application 
+
+* VR Application 
+
+
+
+# Activities Behind Schedule
+
+* Dataset meeting 
+* Source Code and display 
+
+* Schedule Meeting twice a week for a minimum of one hour.
+* Start filling up the Gantt Chart ASAP.
+
+
+# Task to be Completed for the next snapshot.
+
+* Complete the entire Gantt Chart 
+* Starting on the Website
+* Starting Coding Python
+* Having a schedule 
+
+# Challenges, Concerns, Obstacle 
+
+* Not much communication
+* Project is ambiguous
+* Not sure what technology to use
