@@ -30,3 +30,8 @@ The future of healthcare is here, and it's called Medical AI. This cutting-edge 
 * Project Snapshots 5
 
 # Testing
+
+# Weekly Meeting Schedule 
+
+* Every Thursday Starts: 6:00 PM (Meeting will via discord)
+* Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
