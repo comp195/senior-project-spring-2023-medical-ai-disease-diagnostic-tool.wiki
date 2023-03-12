@@ -9,7 +9,7 @@
 ![Snapshot3](https://user-images.githubusercontent.com/100883284/224213791-b86746ec-f169-41ee-82f9-d03e584b6d46.PNG)
 ![Snapshot4](https://user-images.githubusercontent.com/100883284/224213815-fcd1230c-dde8-48aa-a87c-8bdcfb7a9436.PNG)
 
-* Gantt Chart:(https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic- tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx) [Link]
+* Gantt Chart:(https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx) [Link]
 
 
 
