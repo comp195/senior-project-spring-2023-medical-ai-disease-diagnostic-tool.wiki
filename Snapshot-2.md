@@ -2,7 +2,6 @@
 
 # Completed Activities
 
-
 * Created Gantt Chart 
 ![Snapshot1](https://user-images.githubusercontent.com/100883284/224213705-14aefccf-69ea-4bc3-a0ba-e2492ec3f96a.PNG)
 ![Snapshot2](https://user-images.githubusercontent.com/100883284/224213759-52c8bafc-064b-4df2-8271-d96b42206165.PNG)
@@ -17,14 +16,15 @@
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
 * Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
 * Updated README File and Repository
+* Revised System Design document. (Korie Updated the System Design Document 3/16/2023 More edits will be made as we progress deep into the project)
 
 * Web Application 
 
-* Visual Representation Application 
+* Visual Representation Application is in the process should be read by snapshoot 3 Currently Kelvin is working on it.
 
 # Activities Behind Schedule
 
-* Source Code and display 
+* Source Code and Visualization display (Progress have made since snapshoot 1, Teams has been actively working around the clock to achieve the project goal.)
 
 # Weekly Meeting Schedule
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
