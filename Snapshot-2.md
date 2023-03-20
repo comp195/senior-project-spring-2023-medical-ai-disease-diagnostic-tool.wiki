@@ -46,4 +46,4 @@
 
 # Challenges, Concerns, Obstacle 
 
-* Project is still being plan. 
+* "Deployment" Project is still being plan. 
