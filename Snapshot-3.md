@@ -1,17 +1,44 @@
-#For this assignment you must submit your third Project Snapshot. Submit URL to your Wiki page (see below).
+# Project Snapshot 3
 
-Update read me file in your repository that describes the project.
-Project components
-Special notes as needed (this may be added to throughout the semester)
-Updated project plan
-Use the Git Wiki to create a page for each snapshot.
-Identify completed activities. 
-List activities behind schedule
-Specify tasks to be completed for next snapshot
- List challenges, concerns, blockers impeding the project from moving forward.
-Weekly Stand Up Meetings with Professor
-Project artifacts - This should be checked into Git files
-Source code
-Requirements Documents
-Design Documents
-Test plans and results
+# Completed Activities
+
+* Created Gantt Chart 
+   Gantt Chart Update snapshoot
+
+* Gantt Chart: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx)
+
+* Every Thursday Starts: 6:00 PM (Meeting will via discord)
+* Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
+
+# Updated README File and Repository [link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/README.md)
+
+
+* Web Application 
+
+* Visual Representation Application is in the process should be read by snapshoot 3 Currently Kelvin is working on it.
+
+# Activities Behind Schedule
+
+* Source Code and Visualization display (Progress have made since snapshoot 1, Teams has been actively working around the clock to achieve the project goal.)
+
+# Weekly Meeting Schedule
+* Every Thursday Starts: 6:00 PM (Meeting will via discord)
+* Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
+
+# Weekly Stand-Up Meeting with Professor
+* Every Friday at 1:00 PM Via Zoom
+
+# Task to be Completed for the next snapshot.
+* Update README File and Repository
+* Revise System Design document. (Korie Will Update the System Design Document by Snapshot 3)
+
+# Project artifacts - This should be checked into Git files
+* Source code
+* Requirements Documents
+* Design Documents
+* Test plans and results
+
+
+# Challenges, Concerns, Obstacle 
+
+* "Deployment" Project is still being plan. 
