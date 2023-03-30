@@ -30,6 +30,7 @@
 * Every Friday at 1:00 PM Via Zoom
 
 # Task to be Completed for the next snapshot.
+* Senior Project Poster Due on Apr 14, 2023
 * Senior Project Poster Submission
 * Update README File and Repository
 * Data Encoding - If the dataset has categorical features, like gender or type of disease, you should turn them into numbers that the model can use.
