@@ -20,7 +20,7 @@
 
 # Activities Behind Schedule
 
-* Source Code and Visualization display (Progress have made since snapshoot 1, Teams has been actively working around the clock to achieve the project goal.)
+* Source Code and Visualization display (Progress have made since snapshoot 2, Teams has been actively working around the clock to achieve the project goal.)
 
 # Weekly Meeting Schedule
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
@@ -31,7 +31,9 @@
 
 # Task to be Completed for the next snapshot.
 * Update README File and Repository
-* Revise System Design document. (Korie Will Update the System Design Document by Snapshot 3)
+* Data Encoding - If the dataset has categorical features, like gender or type of disease, you should turn them into numbers that the model can use.
+* Data Features - Choose the most important features for the machine learning model and get rid of any features that are redundant or don't matter.
+* Train-Test Split - Break up the data into sets for training, validating, and testing.
 
 # Project artifacts - This should be checked into Git files
 * Source code
