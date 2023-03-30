@@ -20,7 +20,7 @@
 
 # Activities Behind Schedule
 
-* Source Code and Visualization display (Progress have made since snapshoot 2, Teams has been actively working around the clock to achieve the project goal.)
+* Source Code and Visualization display and Machine learning (Progress are being made since snapshoot 2, Teams has been actively working to achieve the project goal.)
 
 # Weekly Meeting Schedule
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
