@@ -3,7 +3,6 @@
 # Completed Activities
 
 * ### Created Gantt Chart 
-## Gantt Chart Update snapshoot coming soon!
 
 * Gantt Chart: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx)
 
@@ -20,7 +19,7 @@
 
 # Activities Behind Schedule
 
-* Source Code and Visualization display and Machine learning (Progress are being made since snapshoot 2, Teams has been actively working to achieve the project goal.)
+* Machine learning (Progress are being made since snapshoot 2, Teams has been actively working to achieve the project goal.)
 
 # Weekly Meeting Schedule
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
