@@ -15,11 +15,11 @@
 
 * Web Application 
 
-* Visual Representation Application is in the process should be ready 04/02/2023 by snapshoot 3 Currently Kelvin is working on it.
+* Visual Representation Application is in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor Canniff input were taken into consideration, and it will be implemented by snapshot 4 due date)
 
 # Activities Behind Schedule
 
-* Machine learning (Progress are being made since snapshoot 2, Teams has been actively working to achieve the project goal.)
+* Machine learning (Progress are being made since snapshoot 2, Teams has been actively working to achieve the project goal. It will be ready by snapshot 4)
 
 # Weekly Meeting Schedule
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
