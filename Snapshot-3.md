@@ -24,9 +24,11 @@
 
 
 
-* Visual Representation Application is in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor 
+# Visual Representation Application 
+* Currently in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor 
   Canniff input were taken into consideration, and it will be implemented by snapshot 4 due date)
 
+# Visual Representation of the dataset 
 
 ![Figure_2](https://user-images.githubusercontent.com/100883284/229405799-6e1e4a6a-a054-4def-8334-7a02c087caaf.png)
 ![Figure_3](https://user-images.githubusercontent.com/100883284/229405801-afb1cfed-ea4d-4d13-922c-d591d3abcc6f.png)
