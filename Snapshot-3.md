@@ -27,6 +27,21 @@
 * Visual Representation Application is in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor 
   Canniff input were taken into consideration, and it will be implemented by snapshot 4 due date)
 
+
+![Figure_2](https://user-images.githubusercontent.com/100883284/229405799-6e1e4a6a-a054-4def-8334-7a02c087caaf.png)
+![Figure_3](https://user-images.githubusercontent.com/100883284/229405801-afb1cfed-ea4d-4d13-922c-d591d3abcc6f.png)
+![Figure_4](https://user-images.githubusercontent.com/100883284/229405804-098c0c98-d592-454c-8923-96745342329e.png)
+![Figure_5](https://user-images.githubusercontent.com/100883284/229405805-230bc3fa-6ff5-4986-863b-e28cd70da47a.png)
+![Figure_6](https://user-images.githubusercontent.com/100883284/229405806-a854879a-0dfe-4c30-a8ca-ce498f4d3238.png)
+![Figure_7](https://user-images.githubusercontent.com/100883284/229405807-8e61f39b-e481-4f8b-b8eb-65d0780302e7.png)
+![Figure_9](https://user-images.githubusercontent.com/100883284/229405809-0b589d05-f939-42ae-8f33-9625c9f7a9a7.png)
+![Figure_10](https://user-images.githubusercontent.com/100883284/229405810-9bc82fee-8062-46f6-9740-8c5cc931569e.png)
+![Figure_11](https://user-images.githubusercontent.com/100883284/229405814-99b1a76f-a743-4473-81d6-ac98c2fb939b.png)
+![Figure_12](https://user-images.githubusercontent.com/100883284/229405816-ff3ce494-5284-45e7-a746-298412c01dab.png)
+![Figure_13](https://user-images.githubusercontent.com/100883284/229405817-9f8938ba-d87f-4e5f-9781-2b6934c75e35.png)
+![Figure_14](https://user-images.githubusercontent.com/100883284/229405818-e84699ce-ba2a-41aa-9ab2-b870adfc5b3e.png)
+![Figure_1](https://user-images.githubusercontent.com/100883284/229405819-bbe16dd7-a8d7-49e5-ad0e-ba0ea0e482ad.png)
+
 # Activities Behind Schedule
 
 * Machine learning (Progress are being made since snapshoot 2, Teams has been actively working to achieve the project goal. It will be ready by snapshot 4)
