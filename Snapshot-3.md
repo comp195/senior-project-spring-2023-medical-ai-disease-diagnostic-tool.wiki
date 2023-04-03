@@ -18,7 +18,14 @@
 
 * Web Application 
 
-* Visual Representation Application is in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor Canniff input were taken into consideration, and it will be implemented by snapshot 4 due date)
+![image](https://user-images.githubusercontent.com/100883284/229404813-50a44bae-087a-4ae2-b6da-d67748c62010.png)
+![image1](https://user-images.githubusercontent.com/100883284/229405130-41e4596a-a854-418b-9e5c-b3a1c97aeaa6.png)
+![image2](https://user-images.githubusercontent.com/100883284/229405033-a9dcf1de-667c-4cb0-8adb-8b61acba099c.png)
+
+
+
+* Visual Representation Application is in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor 
+  Canniff input were taken into consideration, and it will be implemented by snapshot 4 due date)
 
 # Activities Behind Schedule
 
