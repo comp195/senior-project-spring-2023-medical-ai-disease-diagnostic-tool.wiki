@@ -1,17 +1,62 @@
-#For this assignment you must submit your fourth and final Project Snapshot. Submit URL to your Wiki page (see below).
+# Project Snapshot 3
 
-Update read me file in your repository that describes the project.
-Project components
-Special notes as needed (this may be added to throughout the semester)
-Senior Project Poster discussion - Make sure that team understands what needs to be created for the poster. 
-Use the Git Wiki to create a page for each snapshot.
-Identify completed activities. 
-List activities behind schedule
-Specify tasks to be completed for next snapshot
- List challenges, concerns, blockers impeding the project from moving forward.
-Weekly Stand Up Meetings with Professor
-Required Project artifacts - This should be checked into Git files
-Source code
-Requirements Documents
-Design Documents
-Test plans and results
+# Completed Activities
+
+* ### Created Gantt Chart 
+
+
+
+* Gantt Chart: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx)
+
+* Every Thursday Starts: 6:00 PM (Meeting will via discord)
+* Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
+
+* ### Updated README File and Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/README.md)
+* ### Added Project artifacts in the Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/MedicalAI)
+
+
+* Web Application 
+
+![image](https://user-images.githubusercontent.com/100883284/229404813-50a44bae-087a-4ae2-b6da-d67748c62010.png)
+![image1](https://user-images.githubusercontent.com/100883284/229405130-41e4596a-a854-418b-9e5c-b3a1c97aeaa6.png)
+![image2](https://user-images.githubusercontent.com/100883284/229405033-a9dcf1de-667c-4cb0-8adb-8b61acba099c.png)
+
+
+
+# Visual Representation Application 
+* Currently in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor 
+  Canniff input were taken into consideration, and it will be implemented by snapshot 4 due date)
+
+# Visual Representation of the dataset 
+
+
+
+# Activities Behind Schedule
+
+* Machine learning (Progress are being made since snapshoot 2, Teams has been actively working to achieve the project goal. It will be ready by snapshot 4)
+
+# Weekly Meeting Schedule
+* Every Thursday Starts: 6:00 PM (Meeting will via discord)
+* Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
+
+# Weekly Stand-Up Meeting with Professor
+* Every Friday at 1:00 PM Via Zoom
+
+# Task to be Completed for the next snapshot.
+* Senior Project Poster Due on Apr 14, 2023
+* Senior Project Poster Submission
+* Update README File and Repository
+* Data Encoding - If the dataset has categorical features, like gender or type of disease, you should turn them into numbers that the model can use.
+* Data Features - Choose the most important features for the machine learning model and get rid of any features that are redundant or don't matter.
+* Train-Test Split - Break up the data into sets for training, validating, and testing.
+
+# Project artifacts - This should be checked into Git files
+* Source code
+* Requirements Documents
+* Design Documents
+* Test plans and results
+
+
+# Challenges, Concerns, Obstacle 
+
+* "Deployment" Project is still being plan. 
