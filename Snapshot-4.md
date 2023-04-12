@@ -14,6 +14,12 @@
 * ### Updated README File and Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/README.md)
 * ### Added Project artifacts in the Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/MedicalAI)
 
+* Senior Project Poster Submission (Complete)
+
+* ### Senior Project Poster
+
+![SPP](https://user-images.githubusercontent.com/100883284/230666559-bbb9444a-8644-4d76-b7f3-237e3eb731e2.PNG)
+
 
 * Web Application 
 
@@ -26,9 +32,6 @@
 # Visual Representation Application 
 * Currently in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor 
   Canniff input were taken into consideration, and it will be implemented by snapshot 4 due date)
-
-# Senior Project Poster
-![SPP](https://user-images.githubusercontent.com/100883284/230666559-bbb9444a-8644-4d76-b7f3-237e3eb731e2.PNG)
 
 # Visual Representation of the dataset 
 
@@ -86,11 +89,8 @@
 * Every Friday at 1:00 PM Via Zoom
 
 # Task to be Completed for the next snapshot.
-* Senior Project Poster Due on Apr 14, 2023
-* Senior Project Poster Submission
 * Update README File and Repository
-* Data Encoding - If the dataset has categorical features, like gender or type of disease, you should turn them into numbers that the model can use.
-* Data Features - Choose the most important features for the machine learning model and get rid of any features that are redundant or don't matter.
+* Modeling 
 * Train-Test Split - Break up the data into sets for training, validating, and testing.
 
 # Project artifacts - This should be checked into Git files
