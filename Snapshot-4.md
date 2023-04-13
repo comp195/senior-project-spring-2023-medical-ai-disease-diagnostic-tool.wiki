@@ -17,9 +17,7 @@
 * Senior Project Poster Submission (Complete)
 
 * ### Senior Project Poster
-
-![SPP](https://user-images.githubusercontent.com/100883284/230666559-bbb9444a-8644-4d76-b7f3-237e3eb731e2.PNG)
-
+![SPP](https://user-images.githubusercontent.com/100883284/231747238-41e77fc4-d368-4d36-b5fe-4dcc21cebf25.PNG)
 
 * Web Application 
 
