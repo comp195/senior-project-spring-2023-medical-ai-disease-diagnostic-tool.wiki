@@ -15,6 +15,9 @@
 * ### Added Project artifacts in the Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/MedicalAI)
 
 * Senior Project Poster Submission (Complete)
+# Data Processing 
+* Data Processing complete
+* TensorFlow Code is ready to be import into UI and Website.
 
 * ### Senior Project Poster
 ![SPP](https://user-images.githubusercontent.com/100883284/231747238-41e77fc4-d368-4d36-b5fe-4dcc21cebf25.PNG)
@@ -24,7 +27,6 @@
 ![image](https://user-images.githubusercontent.com/100883284/229404813-50a44bae-087a-4ae2-b6da-d67748c62010.png)
 ![image1](https://user-images.githubusercontent.com/100883284/229405130-41e4596a-a854-418b-9e5c-b3a1c97aeaa6.png)
 ![image2](https://user-images.githubusercontent.com/100883284/229405033-a9dcf1de-667c-4cb0-8adb-8b61acba099c.png)
-
 
 
 # Visual Representation Application 
@@ -43,7 +45,8 @@
 
 # Activities Behind Schedule
 
-* Machine learning (Progress are being made since snapshoot 2, Teams has been actively working to achieve the project goal. It will be ready by snapshot 4)
+* Machine learning 
+* Modeling 
 
 # Weekly Meeting Schedule
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
