@@ -17,10 +17,11 @@
 * Senior Project Poster Submission (Complete)
 # Data Processing 
 * Data Processing complete
+* Data Modeling 
 * TensorFlow Code is ready to be import into UI and Website.
 
 * ### Senior Project Poster
-![SPP](https://user-images.githubusercontent.com/100883284/231747238-41e77fc4-d368-4d36-b5fe-4dcc21cebf25.PNG)
+![image](https://user-images.githubusercontent.com/100883284/232181341-012a79c7-4753-470b-bf24-9de849a384cd.png)
 
 * Web Application 
 
