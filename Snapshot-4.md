@@ -21,7 +21,8 @@
 * TensorFlow Code is ready to be import into UI and Website.
 
 * ### Senior Project Poster
-![image](https://user-images.githubusercontent.com/100883284/232181341-012a79c7-4753-470b-bf24-9de849a384cd.png)
+
+![image](https://user-images.githubusercontent.com/100883284/232183801-c4fbb687-5e9e-46ba-9056-cb97329656d7.png)
 
 * Web Application 
 
