@@ -36,20 +36,9 @@
 * Web Application 
 
 ![image](https://user-images.githubusercontent.com/100883284/229404813-50a44bae-087a-4ae2-b6da-d67748c62010.png)
-
-
-# Visual Representation Application 
+ 
 * Currently in the process should be operational by snapshoot 4 team is working to get it up to speed. (Note: Professor 
   Canniff input were taken into consideration, and it will be implemented by snapshot 4 due date)
-
-# Visual Representation of the dataset 
-
-
-
-
-![Figure_1 3](https://user-images.githubusercontent.com/100883284/231911878-6d11016a-bb5a-49a5-b29a-1dc143fcc35e.png)
-![Figure_1 2](https://user-images.githubusercontent.com/100883284/231911879-c921fbf2-18ed-4e5f-b920-c342816a39fa.png)
-![Figure_1 1](https://user-images.githubusercontent.com/100883284/231911880-3955f7f0-9d8f-4f8a-8df9-0e9d797f1b70.png)
 
 
 # Activities Behind Schedule
