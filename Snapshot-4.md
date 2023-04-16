@@ -21,7 +21,7 @@
 * Senior Project Poster Submission (Complete)
 * Data Processing (complete)
 * Data Modeling 
-# Visual Representation of clean data
+# Visual Representation of trained model
 
 ![Figure](https://user-images.githubusercontent.com/100883284/232332829-8721f304-4e76-4d06-9c31-8b33f10b846b.png)
 ![Figure0](https://user-images.githubusercontent.com/100883284/232332836-326a4528-24a5-4e02-a982-f51daecd9508.png)
