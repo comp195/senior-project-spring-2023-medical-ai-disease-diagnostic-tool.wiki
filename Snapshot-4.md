@@ -8,6 +8,10 @@
 
 * Gantt Chart: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx)
 
+![1](https://user-images.githubusercontent.com/100883284/232332907-59de5d48-bddf-4e0d-a3d7-fae26cd36ada.PNG)
+
+![2](https://user-images.githubusercontent.com/100883284/232332918-3def1682-a521-4a1f-b86d-fec770dcc322.PNG)
+
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
 * Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
 
@@ -19,6 +23,13 @@
 * Data Processing complete
 * Data Modeling 
 * TensorFlow Code is ready to be import into UI and Website.
+# Visual Representation of clean data
+
+![Figure](https://user-images.githubusercontent.com/100883284/232332829-8721f304-4e76-4d06-9c31-8b33f10b846b.png)
+![Figure0](https://user-images.githubusercontent.com/100883284/232332836-326a4528-24a5-4e02-a982-f51daecd9508.png)
+![Figure01](https://user-images.githubusercontent.com/100883284/232332842-7999c596-1e2a-469e-ba1e-5248072d11e8.png)
+![Figure02](https://user-images.githubusercontent.com/100883284/232332845-87eacee3-54af-4e3b-a249-8921ba825888.png)
+
 
 * ### Senior Project Poster
 
@@ -27,8 +38,6 @@
 * Web Application 
 
 ![image](https://user-images.githubusercontent.com/100883284/229404813-50a44bae-087a-4ae2-b6da-d67748c62010.png)
-![image1](https://user-images.githubusercontent.com/100883284/229405130-41e4596a-a854-418b-9e5c-b3a1c97aeaa6.png)
-![image2](https://user-images.githubusercontent.com/100883284/229405033-a9dcf1de-667c-4cb0-8adb-8b61acba099c.png)
 
 
 # Visual Representation Application 
