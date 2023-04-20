@@ -1,22 +1,7 @@
 ## Final snapshot 
-
-The project must be completed at this time and tested using your test (or evaluation) plan. 
-
-## Your GitHub Repo should contain:
-
-* Testing plan or evaluation criteria of the project. 
-* Create separate wiki page for the test plan. You need to describe how you validated your code so that everything works. You may upload a word document 
-  or spreadsheet if you collected testing results. 
-* Updated project plan (in wiki) and/or Kanban.
-
 * Final Snapshot #5 - Status report
 
-# Updated system design doc if the code does not match the original design spec. 
-# Git repository must have a PC executable file, iOS/Android package, or URL for a web site.
-# Git commits should reflect effort throughout the semester. If all commits are done just prior to due date and/or commits submitted by one team member, points will be deducted.
-# In addition, if you are in a group, you must submit a peer evaluation for the other group members. Submit the following Word document to Canvas as you project submission. This will be used to provide additional input to the grading process.
-
-
+# Project is completed at this time and tested  
 
 # Completed Activities
 
@@ -32,20 +17,33 @@ The project must be completed at this time and tested using your test (or evalua
 * ### Updated README File and Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/README.md)
 * ### Added Project artifacts in the Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/MedicalAI)
 
-# Design Documents
-* Design Document Update Complete. 
+# Project artifacts - This should be checked into Git files
+* Python Project [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/pythonProject)
+* WEB [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/WEB)
+* Dot idea [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/.idea)
 
-* ### Senior Project Poster
 
 
+# Web Application 
+* Source code
+* Secured website using ........... (Need more info from Kelvin)
+* Conducted extensive testing to ensure that all part of the website is working.
+* Requirements Documents
+* Modified colors of algorithm visualization
+* Modified color, font, and etc. 
 * Web Application 
 
 ![image](https://user-images.githubusercontent.com/100883284/229404813-50a44bae-087a-4ae2-b6da-d67748c62010.png)
- 
 
-# Activities Behind Schedule
+# Design Documents
+* Design Document Update Complete. 
+[link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/System%20Design%20Document%20Team.docx)
 
-* Creating UI
+* ### Senior Project Poster
+! [image] (https://user-images.githubusercontent.com/100883284/232183801-c4fbb687-5e9e-46ba-9056-cb97329656d7.png)
+
+# Peer evaluation for the other group members Individual.
+* Korie, Mansoor, and Kelvin 
 
 # Weekly Meeting Schedule
 
@@ -55,15 +53,14 @@ The project must be completed at this time and tested using your test (or evalua
 # Weekly Stand-Up Meeting with Professor
 * Every Friday at 1:00 PM Via Zoom
 
+# All activities have been completed and there are no challenges or concerns blocking the project from moving forward.
 
+# Need to be worked on
 
-# Project artifacts - This should be checked into Git files
-* Source code
-* Requirements Documents
-* Design Documents
-* Test plans and results
+## Your GitHub Repo should contain:
+* Testing plan or evaluation criteria of the project. 
+* Create separate wiki page for the test plan. You need to describe how you validated your code so that everything works. You may upload a word document 
+  or spreadsheet if you collected testing results. 
 
+# Git repository must have a PC executable file, iOS/Android package, or URL for a web site.
 
-# Challenges, Concerns, Obstacle 
-
-* "Deployment" and choose the most important features for the machine learning model and get rid of any features that are redundant or don't matter.
