@@ -23,7 +23,9 @@
 * Dot idea [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/.idea)
 
 # Final Senior Project Poster
-![SPP](https://user-images.githubusercontent.com/100883284/233871377-b41638d8-4ced-431e-8797-75849d1b2cd1.PNG)
+
+![Poster 2 Final](https://user-images.githubusercontent.com/100883284/235270049-490b17c1-8be2-4341-ae5e-bbb543883ed5.PNG)
+![Poster 1 Final](https://user-images.githubusercontent.com/100883284/235270053-30b9e7b2-2b0b-417c-bf14-fd0e66fdf11b.PNG)
 
 
 # Website 
@@ -46,6 +48,8 @@
 ![TK](https://user-images.githubusercontent.com/100883284/233871392-4a788f7b-5008-4d35-bc16-4d21dc6a7ca9.PNG)
 
 ![New1](https://user-images.githubusercontent.com/100883284/233816382-5e1cceca-76b9-495c-9e64-240bf49429b1.png)
+
+![Korie](https://user-images.githubusercontent.com/100883284/235270071-762f71bb-fb4a-4a13-8b1e-e3e24ae197c2.PNG)
 
 
 # Design Documents
