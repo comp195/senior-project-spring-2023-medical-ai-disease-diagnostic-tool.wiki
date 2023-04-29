@@ -6,7 +6,7 @@
 
 
 
-* Gantt Chart: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx)
+* Gantt Chart: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20%20Gantt.Chart%20%20final.xlsx)
 
 ![1](https://user-images.githubusercontent.com/100883284/232332907-59de5d48-bddf-4e0d-a3d7-fae26cd36ada.PNG)
 
