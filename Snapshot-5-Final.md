@@ -22,6 +22,10 @@
 * WEB [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/WEB)
 * Dot idea [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/.idea)
 
+# Virtual Reality or VR Testing [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/wiki/Virtual-Reality-or-VR-Testing)
+
+
+
 # Final Senior Project Poster
 
 ![Poster 2 Final](https://user-images.githubusercontent.com/100883284/235270049-490b17c1-8be2-4341-ae5e-bbb543883ed5.PNG)
