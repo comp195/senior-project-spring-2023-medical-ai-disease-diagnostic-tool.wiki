@@ -7,7 +7,7 @@
 ![22](https://user-images.githubusercontent.com/100883284/229390561-bb9e416d-7973-4f8f-b42c-47faaec94505.PNG)
 ![33](https://user-images.githubusercontent.com/100883284/229391099-8264bc9b-3db4-4fb5-be49-233bf5fca998.PNG)
 
-* Gantt Chart: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20Disease%20Diagnostic%20Tool.Gantt.Chart.xlsx)
+* Gantt Chart: [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/Medical%20Al%20%20Gantt.Chart%20%20final.xlsx)
 
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
 * Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
