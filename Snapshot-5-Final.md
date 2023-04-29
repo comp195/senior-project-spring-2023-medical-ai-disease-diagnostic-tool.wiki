@@ -14,8 +14,8 @@
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
 * Every Sunday Starts: 1:00 PM (zoom Link: https://pacific.zoom.us/j/93113615764)
 
-* ### Updated README File and Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/README.md)
-* ### Added Project artifacts in the Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/MedicalAI)
+# Updated README File and Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/README.md)
+# Added Project artifacts in the Repository [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/MedicalAI)
 
 # Project artifacts - This should be checked into Git files
 * Python Project [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/pythonProject)
@@ -23,6 +23,8 @@
 * Dot idea [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/tree/main/.idea)
 
 # Virtual Reality or VR Testing [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/wiki/Virtual-Reality-or-VR-Testing)
+
+# Website Testing and Evaluation [Link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/wiki/Website-Testing-and-Evaluation)
 
 
 
