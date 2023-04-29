@@ -1,18 +1,33 @@
 # Website Testing and Evaluation
 
+The following sections comprise all the tests and evaluation criteria performed for the web implementation of the Medical AI Disease Diagnostic Too
+
 # Functionality Tests
 
+The following tests were performed to ensure that the fundamental functionalities of the website are performing in accordance with the desired specifications.
+
 # Link for testing
+The functionality of the following link has been tested and verified to be operational.
 
-* The following link has been tested and verified to be working
 
-* 
+
 # Forms of testing
-* The forms responsible for user login and registration have been tested and verified for the following categories
+1. Start by entering the required personal information, such as your full name, age, and gender.
+2. Next, provide your medical history by answering questions about your current health status, any past medical conditions.
+3. You will then be prompted to input any symptoms you may be experiencing, such as chest pain or shortness of breath.
+4. After inputting your symptoms, the application will run a neural network model to analyze your data and predict the likelihood of heart disease.
+5. The application will then provide you with a probability score, indicating the likelihood of heart disease, and suggest any necessary next steps, such 
+   as scheduling an appointment with a doctor or seeking immediate medical attention.
+6. Finally, the application will allow you to save your results and share them with a healthcare provider, if desired.
+
+During the form test, you should ensure that all questions are clear and easy to understand. Additionally, you should confirm that the application is accurately processing and analyzing the data provided, and providing appropriate recommendations based on the results. Finally, you should verify that the application is properly saving and sharing results as intended.
 
 # Cookies testing
+
 * Kelvin does the Cookies containing user credentials are stored during registration?
+
 # PHP/ HTML/CSS validation
+
 * Is there any syntax errors in php kelvin?
 
 # Usability Tests
