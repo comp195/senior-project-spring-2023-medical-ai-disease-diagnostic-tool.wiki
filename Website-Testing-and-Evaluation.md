@@ -32,7 +32,7 @@ This is a form for collecting health information and symptoms from a user. typic
 
 # Usability Tests
 
-* The following checks have been conducted to ensure that the user experience of the website meets the highest standards:
+The design of the interface was friendly enough to show the form in center, with 2 tone color, and Navigation bar with 3 links. the form has input for health information and radial input to bubble in the symptoms. after submitting it present a output of the prediction and a graph. there is also Responsive implemented for interactive webpage.
 
 # Security Check for SSL Certificate responsible for enabling HTTPS
 
