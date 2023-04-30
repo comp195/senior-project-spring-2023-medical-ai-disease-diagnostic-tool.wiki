@@ -80,9 +80,6 @@
 # Need to be worked on
 
 ## Your GitHub Repo should contain:
-* Testing plan or evaluation criteria of the project. 
-* Create separate wiki page for the test plan. You need to describe how you validated your code so that everything works. You may upload a word document 
-  or spreadsheet if you collected testing results. 
 
 # Git repository must have a PC executable file, iOS/Android package, or URL for a web site.
 
