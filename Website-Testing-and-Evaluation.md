@@ -24,7 +24,7 @@ During the form test, you should ensure that all questions are clear and easy to
 
 # Cookies testing
 
-* Kelvin does the Cookies containing user credentials are stored during registration?
+This is a form for collecting health information and symptoms from a user. typically used to store small pieces of information on the user's browser for a limited period of time and it contains various input fields for cholesterol level, blood pressure, existing illness or medical condition, exercise, travel history, and medical history. The JavaScript code sets up event listeners for when the user inputs data, then checks if the input is within a valid range. If the input is invalid, an error message is displayed next to the input field.
 
 # PHP/ HTML/CSS validation
 
