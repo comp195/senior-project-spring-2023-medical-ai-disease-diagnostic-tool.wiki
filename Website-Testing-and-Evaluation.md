@@ -28,7 +28,7 @@ This is a form for collecting health information and symptoms from a user. typic
 
 # PHP/ HTML/CSS validation
 
-* Is there any syntax errors in php kelvin?
+Validation is crucial in web development as it ensures that the code is valid, secure, and follows the standard rules and guidelines set by the W3C. PHP validation, HTML validation, and CSS validation are essential for creating a user-friendly, accessible, and efficient website. These processes help to prevent errors, improve website performance, and ensure a positive user experience, by performing these validations, web developers can ensure that their code is free from errors and potential security vulnerabilities, and that it will be displayed properly in different web browsers.
 
 # Usability Tests
 
