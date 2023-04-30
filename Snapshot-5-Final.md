@@ -63,8 +63,6 @@
 * Design Document Update Complete. 
 [link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/System%20Design%20Document%20Team.docx)
 
-* ### Senior Project Poster
-! [image] (https://user-images.githubusercontent.com/100883284/232183801-c4fbb687-5e9e-46ba-9056-cb97329656d7.png)
 
 # Peer evaluation for the other group members Individual.
 * Korie, Mansoor, and Kelvin 
