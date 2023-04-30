@@ -35,4 +35,4 @@ Validation is crucial in web development as it ensures that the code is valid, s
 The design of the interface was friendly enough to show the form in center, with 2 tone color, and Navigation bar with 3 links. the form has input for health information and radial input to bubble in the symptoms. after submitting it present a output of the prediction and a graph. there is also Responsive implemented for interactive webpage.
 
 # Security Check for SSL Certificate responsible for enabling HTTPS
-
+The website has HTTPS with protocol to encrypt communications so that attackers can't steal data. SSL/TLS also confirms that a website server is who it says it is, preventing impersonations.  HTTPS is a protocol that uses SSL/TLS encryption to secure the communication between a user's browser and a website's server. This encryption ensures that any sensitive data, such as information, transmitted between the user's browser and the server cannot be intercepted and read by attackers.
