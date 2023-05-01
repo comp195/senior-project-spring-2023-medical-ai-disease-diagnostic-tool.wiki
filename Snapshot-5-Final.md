@@ -64,9 +64,6 @@
 [link](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/blob/main/System%20Design%20Document%20Team.docx)
 
 
-# Peer evaluation for the other group members Individual.
-* Korie, Mansoor, and Kelvin 
-
 # Weekly Meeting Schedule
 
 * Every Thursday Starts: 6:00 PM (Meeting will via discord)
@@ -75,11 +72,13 @@
 # Weekly Stand-Up Meeting with Professor
 * Every Friday at 1:00 PM Via Zoom
 
-# All activities have been completed and there are no challenges or concerns blocking the project from moving forward.
+# Project is Complete and ready for Oral Presentation Day
+
+All activities have been completed and there are no challenges or concerns blocking the project from moving forward.
 
 # Need to be worked on
 
-## Your GitHub Repo should contain:
+Your GitHub Repo should contain:
 
-# Git repository must have a PC executable file, iOS/Android package, or URL for a web site.
+ Git repository must have a PC executable file, iOS/Android package, or URL for a web site.
 
