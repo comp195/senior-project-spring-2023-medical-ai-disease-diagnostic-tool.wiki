@@ -74,6 +74,8 @@
 
 # Project is Complete and ready for Oral Presentation Day
 
+![SPOP](https://user-images.githubusercontent.com/100883284/236571780-6d46674c-cdd8-44db-94e1-edfe021daf6d.PNG)
+
 All activities have been completed and there are no challenges or concerns blocking the project from moving forward.
 
 # Need to be worked on
