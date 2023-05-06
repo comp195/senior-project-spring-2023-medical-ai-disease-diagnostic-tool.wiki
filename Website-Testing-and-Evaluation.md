@@ -3,6 +3,8 @@
 
 # Website Link: [Link](https://kelvinluk.github.io/KelvinDiagnosticTool.github.io/MAINweb.html)
 
+![Web](https://user-images.githubusercontent.com/100883284/236638605-23d826ce-e3ff-4015-b64b-e5e1db486518.PNG)
+
 The following sections comprise all the tests and evaluation criteria performed for the web implementation of the Medical AI Disease Diagnostic Too
 
 # Functionality Tests
