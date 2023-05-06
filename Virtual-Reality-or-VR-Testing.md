@@ -43,9 +43,11 @@ Our testing involved three specific test cases:
 3. During the testing, participants will be encouraged to think aloud and provide feedback on their experience with the model.
 4. After each test case, participants will be asked a series of follow-up questions to gather more detailed feedback.
 45. Once all test cases have been completed, participants will be asked to complete a post-test survey to provide additional feedback on their overall experience with the model.
-
+# Tkinter Application Dashboard
 ![TK](https://user-images.githubusercontent.com/100883284/236634995-f0a4a183-7876-4fed-8007-c86c1d8c1d6f.PNG)
+# Tkinter Application Dashboard with Patient Input and Result
 ![Result](https://user-images.githubusercontent.com/100883284/236635288-cfb12893-9886-43f1-9052-e13fb5f1a12f.PNG)
+![New1](https://user-images.githubusercontent.com/100883284/233816382-5e1cceca-76b9-495c-9e64-240bf49429b1.png)
 
 
 # Data Analysis
