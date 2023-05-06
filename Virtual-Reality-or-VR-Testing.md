@@ -44,7 +44,12 @@ Our testing involved three specific test cases:
 4. After each test case, participants will be asked a series of follow-up questions to gather more detailed feedback.
 45. Once all test cases have been completed, participants will be asked to complete a post-test survey to provide additional feedback on their overall experience with the model.
 
+![TK](https://user-images.githubusercontent.com/100883284/236634995-f0a4a183-7876-4fed-8007-c86c1d8c1d6f.PNG)
+![Result](https://user-images.githubusercontent.com/100883284/236635288-cfb12893-9886-43f1-9052-e13fb5f1a12f.PNG)
+
+
 # Data Analysis
 The feedback gathered during the testing will be analyzed to identify common themes and areas for improvement. We will also look for any patterns or trends in the data to inform our decision-making on how to improve the model. The results of the usability testing will be used to make updates to the TensorFlow TKinter Application Model, with the goal of providing a more user-friendly and effective tool for predicting heart disease.
+
 
 
