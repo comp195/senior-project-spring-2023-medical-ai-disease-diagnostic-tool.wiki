@@ -36,13 +36,17 @@
 
 
 # Website 
+
+# Website Link: [Link](https://kelvinluk.github.io/KelvinDiagnosticTool.github.io/MAINweb.html)
+
+![Web](https://user-images.githubusercontent.com/100883284/236638605-23d826ce-e3ff-4015-b64b-e5e1db486518.PNG)
+
 * Source code
-* Secured website using ........... (Need more info from Kelvin)
 * Conducted extensive testing to ensure that all part of the website is working.
 * Requirements Documents
 * Modified colors of algorithm visualization
 * Modified color, font, and etc. 
-![image](https://user-images.githubusercontent.com/100883284/229404813-50a44bae-087a-4ae2-b6da-d67748c62010.png)
+
 
 # Application 
 
