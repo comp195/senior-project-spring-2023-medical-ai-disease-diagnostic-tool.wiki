@@ -78,9 +78,6 @@
 
 All activities have been completed and there are no challenges or concerns blocking the project from moving forward.
 
-# Need to be worked on
+# Git repository must have a PC executable file, iOS/Android package, or URL for a web site.
 
-Your GitHub Repo should contain:
-
- Git repository must have a PC executable file, iOS/Android package, or URL for a web site.
-
+[my-electron-app.zip](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/files/11410886/my-electron-app.zip)
