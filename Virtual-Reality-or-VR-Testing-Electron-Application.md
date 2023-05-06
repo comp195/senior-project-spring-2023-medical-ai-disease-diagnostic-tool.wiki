@@ -45,3 +45,7 @@ Finally, unit tests should be created to ensure that the data is cleaned properl
 
 # Conclusion:
 By following these steps, we can ensure that our electron application for heart disease prediction is thoroughly tested and free of errors. The unit tests will cover all aspects of the data processing, communication, and clean data, and will help us catch any issues early in the development process. This will allow us to deliver a high-quality, reliable application to our users.
+
+# Application 
+[my-electron-app.zip](https://github.com/comp195/senior-project-spring-2023-medical-ai-disease-diagnostic-tool/files/11410887/my-electron-app.zip)
+
